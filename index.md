@@ -1,5 +1,5 @@
 ---
-title: Quantum Court Captain — Politique de confidentialité / Privacy policy
+title: Quantum Court Captain — Politique de confidentialité / Privacy policy 
 ---
 
 [English version](#english)
